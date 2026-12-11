@@ -1,0 +1,125 @@
+/* Estilizações globais para as notas e títulos de texto */
+.note,
+.text-select,
+.text-selected {
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.6), 3px 3px 5px rgb(10, 25, 40);
+}
+
+/* Configurações estruturais dos cards */
+.note-selected,
+.note-select {
+  width: 300px;
+  font-size: 5rem;
+  text-align: center;
+  font-family: fantasy;
+}
+
+/* Card "Tocando" - Destaque em Ciano Neon com efeito de vidro translúcido */
+.note-selected {
+  background: rgba(0, 229, 255, 0.03) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4), 0 0 20px rgba(0, 229, 255, 0.2) !important;
+  background-image: linear-gradient(135deg, rgba(0, 229, 255, 0.3) 0%, rgba(0, 128, 255, 0.1) 100%) !important;
+  border: 1px solid rgba(0, 229, 255, 0.5) !important;
+  color: #ffffff !important;
+}
+
+/* Card "Escolhendo" - Tom secundário harmônico com o fundo escuro */
+.note-select {
+  color: #00e5ff !important;
+  background: rgba(10, 35, 60, 0.45) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(0, 229, 255, 0.25) !important;
+}
+
+/* Tipografia dos rótulos internos */
+.text-select,
+.text-selected {
+  font-size: 1.5rem;
+  text-align: center;
+  font-family: fantasy;
+  letter-spacing: 1px;
+}
+
+.text-select {
+  color: #8ab4f8 !important;
+}
+
+.text-selected {
+  color: #00e5ff !important;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 600px) {
+  .note-selected,
+  .note-select {
+    font-size: 6rem;
+  }
+}/* Estilizações globais para as notas e títulos de texto */
+.note,
+.text-select,
+.text-selected {
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.6), 3px 3px 5px rgb(10, 25, 40);
+}
+
+/* Configurações estruturais dos cards */
+.note-selected,
+.note-select {
+  width: 300px;
+  font-size: 5rem;
+  text-align: center;
+  font-family: fantasy;
+}
+
+/* Card "Tocando" - Destaque em Ciano Neon com efeito de vidro translúcido */
+.note-selected {
+  background: rgba(0, 229, 255, 0.03) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4), 0 0 20px rgba(0, 229, 255, 0.2) !important;
+  background-image: linear-gradient(135deg, rgba(0, 229, 255, 0.3) 0%, rgba(0, 128, 255, 0.1) 100%) !important;
+  border: 1px solid rgba(0, 229, 255, 0.5) !important;
+  color: #ffffff !important;
+}
+
+/* Card "Escolhendo" - Tom secundário harmônico com o fundo escuro */
+.note-select {
+  color: #00e5ff !important;
+  background: rgba(10, 35, 60, 0.45) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(0, 229, 255, 0.25) !important;
+}
+
+/* Tipografia dos rótulos internos */
+.text-select,
+.text-selected {
+  font-size: 1.5rem;
+  text-align: center;
+  font-family: fantasy;
+  letter-spacing: 1px;
+}
+
+.text-select {
+  color: #8ab4f8 !important;
+}
+
+.text-selected {
+  color: #00e5ff !important;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 600px) {
+  .note-selected,
+  .note-select {
+    font-size: 6rem;
+  }
+}
